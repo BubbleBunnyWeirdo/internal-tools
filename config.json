@@ -1,0 +1,26 @@
+{
+  "author": "Tarian Talbot",
+  "role": "UI Engineer",
+  "workspace": "LOCAL",
+  "last_export": "2023-11-14",
+  "notes": "Quick export before flight"
+}
+{
+  "appName": "ProjectAlpha",
+  "version": "1.0.4",
+  "isProduction": false,
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "timeout": 3000
+  },
+  "features": [
+    "dark_mode",
+    "biometric_login",
+    "push_notifications"
+  ],
+  "database": {
+    "type": "postgresql",
+    "maxConnections": 20
+  }
+}
